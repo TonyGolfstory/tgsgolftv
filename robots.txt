@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tgsgolftv.com/sitemap.xml
+#DaumWebMasterTool:f1ee819ccd84b2194be4f4a120599017eb9fcdb5db7aec3099acaf94e465e1dc:B5EkreSpcB4xXMZcGTwTDQ==
